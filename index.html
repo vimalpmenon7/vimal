@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Gouri ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ffb6c1,#ff2e63);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.page{
+display:none;
+padding:40px 20px;
+min-height:100vh;
+animation:fade 0.6s ease-in-out;
+}
+
+.active{display:block;}
+
+@keyframes fade{
+from{opacity:0;transform:scale(0.98);}
+to{opacity:1;transform:scale(1);}
+}
+
+h1{font-size:32px;margin-bottom:20px;}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:50px;
+font-size:18px;
+cursor:pointer;
+margin:10px;
+transition:0.3s;
+}
+
+#yesBtn{
+background:#ff1744;
+color:white;
+box-shadow:0 0 20px rgba(255,0,100,0.7);
+}
+
+#yesBtn:hover{transform:scale(1.1);}
+
+#noBtn{
+background:white;
+color:#ff1744;
+font-size:14px;
+}
+
+.gift{
+font-size:70px;
+margin:25px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.gift:hover{
+transform:scale(1.2) rotate(10deg);
+}
+
+.letter{
+background:white;
+color:#333;
+padding:30px;
+border-radius:20px;
+max-width:650px;
+margin:auto;
+box-shadow:0 0 30px rgba(255,255,255,0.6);
+}
+
+.memory-img{
+width:250px;
+height:250px;
+object-fit:cover;
+margin:15px;
+clip-path:polygon(50% 0%, 100% 35%, 80% 100%, 50% 80%, 20% 100%, 0% 35%);
+box-shadow:0 0 25px rgba(255,255,255,0.7);
+transition:0.3s;
+}
+
+.memory-img:hover{transform:scale(1.05);}
+
+.backBtn{
+background:white;
+color:#ff1744;
+}
+
+.popup{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+color:#ff1744;
+padding:30px;
+border-radius:20px;
+display:none;
+box-shadow:0 0 40px rgba(0,0,0,0.3);
+z-index:1000;
+}
+
+.heart{
+position:fixed;
+width:15px;
+height:15px;
+background:red;
+transform:rotate(45deg);
+animation:float 6s linear infinite;
+}
+
+.heart:before,
+.heart:after{
+content:'';
+width:15px;
+height:15px;
+background:red;
+border-radius:50%;
+position:absolute;
+}
+
+.heart:before{top:-7px;left:0;}
+.heart:after{left:-7px;top:0;}
+
+@keyframes float{
+0%{transform:translateY(100vh) rotate(45deg);}
+100%{transform:translateY(-10vh) rotate(45deg);}
+}
+
+.confetti{
+position:fixed;
+width:10px;
+height:10px;
+top:0;
+animation:fall 3s linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:1;
+}
+100%{
+transform:translateY(100vh) rotate(360deg);
+opacity:0;
+}
+}
+
+</style>
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<script>
+for(let i=0;i<20;i++){
+let heart=document.createElement('div');
+heart.className="heart";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(4+Math.random()*4)+"s";
+document.body.appendChild(heart);
+}
+</script>
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+<h1>hey pennumpille 💕<br>will u be my valentine?</h1>
+<button id="yesBtn">YES ❤️</button>
+<button id="noBtn">no 🤍</button>
+<p id="noMsg"></p>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+<h1>Choose your surprise Penne 🎁</h1>
+<div class="gift" onclick="showPage('flowers')">🎁</div>
+<div class="gift" onclick="showPage('letter')">🎁</div>
+<div class="gift" onclick="showPage('memories')">🎁</div>
+<br>
+<button class="backBtn" onclick="showPage('page1')">⬅ Back</button>
+</div>
+
+<!-- FLOWERS -->
+<div id="flowers" class="page">
+<h1>🌸 For My Beautiful Gouri 🌸</h1>
+<p>
+Here are some flowers for my beautiful babyyy 🌸<br><br>
+Just like these flowers, you make my world softer,
+brighter and more alive every single day.<br><br>
+You are my favourite person in this entire world ❤️
+</p>
+<img src="https://images.pexels.com/photos/931177/pexels-photo-931177.jpeg?auto=compress&cs=tinysrgb&w=400" width="200">
+<img src="https://images.pexels.com/photos/2111192/pexels-photo-2111192.jpeg?auto=compress&cs=tinysrgb&w=400" width="200">
+<img src="https://images.pexels.com/photos/1883385/pexels-photo-1883385.jpeg?auto=compress&cs=tinysrgb&w=400" width="200">
+<br><br>
+
+
+
+<button class="backBtn" onclick="showPage('page2')">⬅ Back to Gifts</button>
+</div>
+
+<!-- LETTER -->
+<div id="letter" class="page">
+<h1>💌 My Love Letter 💌</h1>
+<div class="letter">
+My dear pennumpille,<br><br>
+Nee oru talavedana anelm I don’t mind it because I lub u 😌<br>
+Sometimes nee udayp anelm, but inside nee nalla caring aa…<br>
+Pinne korch beautifulm… okay okay… korch alla… actually more than korch 😏<br>
+Kurch romantic okke avam nink ketto… I’m waiting 😌<br><br>
+Wenn wir uns das nächste Mal sehen,<br>
+lass uns küssen und zusammen Spaß haben 💋<br><br>
+Until then I’ll be smiling randomly thinking about you.<br><br>
+Ummaaaa 💕
+</div>
+<br>
+<button class="backBtn" onclick="showPage('page2')">⬅ Back to Gifts</button>
+</div>
+
+<!-- MEMORIES -->
+<div id="memories" class="page">
+<h1>Our Memories ❤️</h1>
+<p>Inim Kore photos edknm hoo enit nee post chytooo umma 💕</p>
+<img src="memory1.jpeg" class="memory-img">
+<img src="memory2.jpeg" class="memory-img">
+<img src="memory3.jpeg" class="memory-img">
+<br>
+<button class="backBtn" onclick="showPage('page2')">⬅ Back to Gifts</button>
+</div>
+
+<div class="popup" id="popup">
+<h2>Happy Valentines Day Gouri 💕</h2>
+<button onclick="closePopup()">Tap for surprises ✨</button>
+</div>
+
+<script>
+function showPage(id){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+createConfetti();
+}
+
+document.getElementById('yesBtn').onclick=function(){
+document.getElementById('popup').style.display="block";
+createConfetti();
+}
+
+function closePopup(){
+document.getElementById('popup').style.display="none";
+showPage('page2');
+}
+
+document.getElementById('noBtn').onmouseover=function(){
+this.style.position="absolute";
+this.style.top=Math.random()*400+"px";
+this.style.left=Math.random()*400+"px";
+document.getElementById('noMsg').innerText="sorry Gouri 😌 u cant say no";
+}
+
+function createConfetti(){
+for(let i=0;i<50;i++){
+
+let conf=document.createElement('div');
+
+conf.style.position="fixed";
+conf.style.left=Math.random()*100+"vw";
+conf.style.top="-10px";
+conf.style.width="10px";
+conf.style.height="10px";
+conf.style.backgroundColor=["#ff1744","#ff69b4","#ffffff"][Math.floor(Math.random()*3)];
+conf.style.borderRadius=Math.random()>0.5 ? "50%" : "0";
+conf.style.transform=Math.random()>0.7 ? "rotate(45deg)" : "none";
+
+conf.style.animation="fall 3s linear forwards";
+
+document.body.appendChild(conf);
+
+setTimeout(()=>conf.remove(),3000);
+}
+}
+
+</script>
+
+</body>
+</html>
